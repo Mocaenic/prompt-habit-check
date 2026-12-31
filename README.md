@@ -1,5 +1,7 @@
 # Prompt habit check
 
+**[한글 설명 보기 ↓](#한글-설명)**
+
 Did you fight with an AI, correct the same thing again and again, or tear up your whole setup? This skill looks back at those moments and shows what you could say differently next time. It also points out when the AI was the one at fault.
 
 **Status: early version. Tried only in Claude chat. Not tried in Orca or other tools, including Claude Code.**
