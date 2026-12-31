@@ -5,5 +5,6 @@
   "author": {
     "name": "Mocaenic"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/Mocaenic/prompt-habit-check/blob/main/PRIVACY.md"
 }

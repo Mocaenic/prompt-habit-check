@@ -24,4 +24,4 @@ Some people shout, some swear, some quietly say "start over". The skill learns y
 
 ## Privacy
 
-See the [Privacy](PRIVACY.md) note.
+See the [Privacy](https://github.com/Mocaenic/prompt-habit-check/blob/main/PRIVACY.md) note.
