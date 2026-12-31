@@ -30,7 +30,7 @@ No quote to support it, no diagnosis.
 
 - The one thing most worth changing
 - Up to 3 habits: **what I said**, **what happened**, **say it like this**
-- In "say it like this", swap feelings for something checkable when it fits: a number, a place, an example
+- In "say it like this", use numbers. If the right number is unknown, do not invent one: have the sentence say so, such as "I don't know the number, suggest one first"
 - AI mistakes, with one instruction line if they repeat (do not edit files without permission)
 - One thing the user does well, and what you could not read
 - Compared with the saved note: counts and how much was read. If ranges differ a lot, do not compare.
