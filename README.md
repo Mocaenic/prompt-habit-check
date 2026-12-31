@@ -21,3 +21,7 @@ Some people shout, some swear, some quietly say "start over". The skill learns y
 - Only if you say yes, it saves a short note (your frustration wording, up to three habits, counts, and your corrections) in your own Claude memory or a local file, so the next check can show what changed. Say "forget it" to remove it.
 - Contains instructions only: no scripts, and no outside servers or services.
 - The causes it names are the AI's opinion and can be wrong.
+
+## Privacy
+
+See the [Privacy](PRIVACY.md) note.
