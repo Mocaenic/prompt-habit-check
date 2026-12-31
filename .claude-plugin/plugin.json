@@ -1,0 +1,9 @@
+{
+  "name": "prompt-habit-check",
+  "version": "0.3.0",
+  "description": "Find the prompting habits that make your AI chats go wrong, and see whose fault it was: yours or the AI's. Early version, tried only in Claude chat.",
+  "author": {
+    "name": "Mocaenic"
+  },
+  "license": "MIT"
+}
