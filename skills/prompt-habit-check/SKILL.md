@@ -38,6 +38,11 @@ Causes are your opinion. No blaming or flattering.
 
 ## 5. Remember
 
-Read any saved note at the start. After the report ask "Remember this for next time?" Only on yes, save the date, frustration wording, habits and counts, never conversations or names, in Claude's memory or `~/.claude/prompt-habit-check.md`. Delete or fix it when asked.
+Read any saved note at the start. End every report with these questions in the user's language, each on its own line as a `###` heading, with nothing after them:
 
-Then ask "Did I get anything wrong?" and keep the answer in the same note, again only on yes. If the same correction comes up twice, propose an edit to this skill that stays short, and change it only if the user approves.
+### Remember this for next time?
+### Want me to look at how to cut the AI's mistakes?
+
+Ask the second only if you found AI mistakes. Only on yes to the first, save the date, frustration wording, habits and counts, never conversations or names, in Claude's memory or `~/.claude/prompt-habit-check.md`. Delete or fix it when asked. On yes to the second, suggest short instruction lines and change no file without permission.
+
+After they answer, ask "Did I get anything wrong?" and keep the answer in the same note, again only on yes. If the same correction comes up twice, propose an edit to this skill that stays short, and change it only if the user approves.
